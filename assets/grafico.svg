@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#16294d"/>
+<rect x="18" y="18" width="784" height="424" fill="none" stroke="#c9a227" stroke-width="2"/>
+<rect x="26" y="26" width="768" height="408" fill="#f6efdd"/>
+<text x="410" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#16294d">PASSAPORTE · ARA 416</text>
+<text x="410" y="100" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="16" fill="#2b2b26">Nenhuma chave sem visto. Cobertura por idioma (base pt, 12 chaves).</text>
+<text x="136" y="167" text-anchor="end" font-family="Georgia, serif" font-size="17" fill="#2b2b26">pt (base)</text>
+<rect x="150" y="150" width="490" height="24" fill="#e7dcc0"/>
+<rect x="150" y="150" width="490.0" height="24" fill="#16294d"/>
+<text x="654" y="167" font-family="monospace" font-size="16" fill="#2b2b26">100.0%</text>
+<text x="136" y="213" text-anchor="end" font-family="Georgia, serif" font-size="17" fill="#2b2b26">de</text>
+<rect x="150" y="196" width="490" height="24" fill="#e7dcc0"/>
+<rect x="150" y="196" width="122.5" height="24" fill="#b03a2e"/>
+<text x="654" y="213" font-family="monospace" font-size="16" fill="#2b2b26">25.0%</text>
+<text x="136" y="259" text-anchor="end" font-family="Georgia, serif" font-size="17" fill="#2b2b26">en</text>
+<rect x="150" y="242" width="490" height="24" fill="#e7dcc0"/>
+<rect x="150" y="242" width="408.2" height="24" fill="#b03a2e"/>
+<text x="654" y="259" font-family="monospace" font-size="16" fill="#2b2b26">83.3%</text>
+<text x="136" y="305" text-anchor="end" font-family="Georgia, serif" font-size="17" fill="#2b2b26">es</text>
+<rect x="150" y="288" width="490" height="24" fill="#e7dcc0"/>
+<rect x="150" y="288" width="326.8" height="24" fill="#b03a2e"/>
+<text x="654" y="305" font-family="monospace" font-size="16" fill="#2b2b26">66.7%</text>
+<text x="136" y="351" text-anchor="end" font-family="Georgia, serif" font-size="17" fill="#2b2b26">fr</text>
+<rect x="150" y="334" width="490" height="24" fill="#e7dcc0"/>
+<rect x="150" y="334" width="490.0" height="24" fill="#1e7a4c"/>
+<text x="654" y="351" font-family="monospace" font-size="16" fill="#2b2b26">100.0%</text>
+<line x1="591.0" y1="140" x2="591.0" y2="364" stroke="#c9a227" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="591.0" y="136" text-anchor="middle" font-family="monospace" font-size="12" fill="#2b2b26">limiar 90%</text>
+<text x="410" y="416" text-anchor="middle" font-family="Georgia, serif" font-size="15" fill="#2b2b26">1 aprovado(s) · 3 negado(s) · 19 problema(s) · cobertura média 68.8%</text>
+</svg>
