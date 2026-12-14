@@ -1,0 +1,18 @@
+{
+  "app": {
+    "titulo": "Pasaporte",
+    "saudacao": "¡Hola, {nome}!",
+    "itens_other": "{count} artículos"
+  },
+  "menu": {
+    "inicio": "Inicio",
+    "sair": "Salir",
+    "ajuda": "Ayuda"
+  },
+  "erro": {
+    "generico": "Algo salió mal."
+  },
+  "perfil": {
+    "nome": "Nombre"
+  }
+}

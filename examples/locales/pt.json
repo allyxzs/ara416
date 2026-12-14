@@ -1,0 +1,24 @@
+{
+  "app": {
+    "titulo": "Passaporte",
+    "saudacao": "Olá, {nome}!",
+    "itens_one": "{count} item",
+    "itens_other": "{count} itens"
+  },
+  "menu": {
+    "inicio": "Início",
+    "sair": "Sair",
+    "ajuda": "Ajuda"
+  },
+  "erro": {
+    "rede": "Sem conexão, {nome}. Tente em {segundos} segundos.",
+    "generico": "Algo deu errado."
+  },
+  "perfil": {
+    "nome": "Nome",
+    "email": "E-mail"
+  },
+  "rodape": {
+    "direitos": "© {ano} Equipe Passaporte"
+  }
+}

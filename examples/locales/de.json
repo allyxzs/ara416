@@ -1,0 +1,13 @@
+{
+  "app": {
+    "titulo": "Reisepass"
+  },
+  "menu": {
+    "inicio": "Start",
+    "sair": "",
+    "alt": "Alt"
+  },
+  "perfil": {
+    "nome": "Name"
+  }
+}

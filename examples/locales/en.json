@@ -1,0 +1,24 @@
+{
+  "app": {
+    "titulo": "Passport",
+    "saudacao": "Hello, {name}!",
+    "itens_one": "{count} item",
+    "itens_other": "{count} items"
+  },
+  "menu": {
+    "inicio": "Home",
+    "sair": "Sign out",
+    "legado": "Legacy"
+  },
+  "erro": {
+    "rede": "No connection, {nome}.",
+    "generico": ""
+  },
+  "perfil": {
+    "nome": "Name",
+    "email": "E-mail"
+  },
+  "rodape": {
+    "direitos": "© {ano} Passport Team"
+  }
+}
